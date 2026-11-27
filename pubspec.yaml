@@ -1,0 +1,22 @@
+name: games
+description: B-Games - Pirogue du Fleuve
+publish_to: none
+version: 1.2.0+3
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.2.0
+  audioplayers: ^6.0.0
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: assets/icon.png
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/music.wav
+    - assets/icon.png
